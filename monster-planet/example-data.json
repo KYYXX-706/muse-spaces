@@ -1,0 +1,1 @@
+{"pairingExample":{"a":"示例甲虫","b":"示例蜗牛","child1":"示例圆球怪","child2":"示例圆球怪"},"save":{"capacity":6,"coins":120,"genes":{"示例圆球怪":3,"示例甲虫":2,"示例蜗牛":1},"lit":["示例甲虫"],"monsters":[{"collectCount":1,"id":"m1","species":"示例甲虫"},{"collectCount":0,"id":"m2","species":"示例圆球怪"}],"tasks":{"collect-10":"in-progress","first-hatch":"claimed"}},"说明":"虚构示例存档，非真实玩家数据"}
