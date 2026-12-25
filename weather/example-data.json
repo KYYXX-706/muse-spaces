@@ -1,0 +1,13 @@
+{
+  "说明": "示例快照结构",
+  "snapshot": {
+    "city": "示例城市",
+    "current": {
+      "temp": 8,
+      "feelsLike": 6,
+      "condition": "多云"
+    },
+    "rideVerdict": "适合骑行",
+    "source": "示例"
+  }
+}

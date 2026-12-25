@@ -1,0 +1,23 @@
+{
+  "说明": "虚构示例，非真实账单",
+  "transactions": [
+    {
+      "date": "2026-01-05",
+      "belongMonth": "2026-01",
+      "category": "餐饮",
+      "amount": -60,
+      "shareRatio": 0.5,
+      "personalAmount": -30,
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-01-01",
+      "belongMonth": "2026-01",
+      "category": "收入",
+      "amount": 2000,
+      "shareRatio": 1,
+      "personalAmount": 2000,
+      "status": "confirmed"
+    }
+  ]
+}

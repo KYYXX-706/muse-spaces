@@ -1,0 +1,12 @@
+{
+  "说明": "示例清单项",
+  "items": [
+    {
+      "kind": "file",
+      "name": "example-old-export.zip",
+      "size": 1048576,
+      "mark": "pending",
+      "protected": false
+    }
+  ]
+}

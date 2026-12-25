@@ -1,0 +1,15 @@
+{
+  "说明": "示例 LessonSpec",
+  "lesson": {
+    "title": "一次函数图像",
+    "problem": "画出 y=2x+1 的图像",
+    "objects": [
+      {
+        "type": "function",
+        "expr": "2x+1"
+      }
+    ],
+    "answer": "过 (0,1)、(-0.5,0) 的直线",
+    "conclusion": "斜率决定倾斜方向，截距决定与 y 轴交点。"
+  }
+}
